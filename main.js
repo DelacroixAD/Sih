@@ -1,3 +1,10 @@
+// Logout function
+function logout() {
+    sessionStorage.removeItem("isLoggedIn");
+    sessionStorage.removeItem("userEmail");
+    window.location.href = "login.html";
+}
+
 // Background floating shapes
 const shapesContainer = document.getElementById('shapes-background');
 const numberOfShapes = 25;

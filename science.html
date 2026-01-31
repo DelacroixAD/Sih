@@ -22,33 +22,60 @@
     </section>
 
     <section id="animatedHero" class="gamify-science-animated-hero">
-        <div class="pixel-star star-1"></div>
-        <div class="pixel-star star-2"></div>
-        <div class="pixel-star star-3"></div>
-        <div class="pixel-star star-4"></div>
-        <div class="pixel-spaceship"></div>
-        <div class="pixel-planet"></div>
-        <div class="pixel-mountains"></div>
-        <div class="hero-content-area-animated">
-            </div>
+        <!-- Starry Background -->
+        <div class="stars"></div>
+        <div class="moon"></div>
         
-        <div class="hero-tabs-container">
-            <section class="game-cards-section" id="featured-games">
-        <div class="game-card">
-            <img src="https://placehold.co/600x400/87CEEB/ffffff?text=Potion+Mixer+Preview" alt="Potion Mixer Preview Image">
-            <div class="game-card-content">
-                <h3>Potion Mixer</h3>
-                <button class="play-game-button">Play Now!</button>
+        <!-- Carousel Container -->
+        <div class="carousel-container">
+            <button class="carousel-arrow carousel-arrow-left" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <div class="carousel-wrapper" id="featured-games">
+                <div class="carousel-track">
+                    <!-- Game Card 1 - Newton's Net -->
+                    <div class="game-card">
+                        <div class="game-card-image">
+                            <img src="https://placehold.co/450x280/87CEEB/2F4F4F?text=Newton's+Net+Game" alt="Newton's Net">
+                        </div>
+                        <div class="game-card-content">
+                            <h3>Newton's Net</h3>
+                            <button class="play-game-button">Play Now!</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Game Card 2 - Upcoming -->
+                    <div class="game-card">
+                        <div class="game-card-image upcoming-card">
+                            <div class="coming-soon-banner">
+                                <div class="pixel-heart">♥</div>
+                                <div class="coming-soon-text">COMING<br>SOON</div>
+                                <div class="pixel-heart">♥</div>
+                            </div>
+                        </div>
+                        <div class="game-card-content">
+                            <h3>Upcoming</h3>
+                            <button class="play-game-button">Play Now!</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Game Card 3 - Astro Explorer -->
+                    <div class="game-card">
+                        <div class="game-card-image">
+                            <img src="https://placehold.co/450x280/FFA500/8B4513?text=Astro+Explorer" alt="Astro Explorer">
+                        </div>
+                        <div class="game-card-content">
+                            <h3>Astro Explorer</h3>
+                            <button class="play-game-button">Play Now!</button>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="game-card">
-            <img src="https://placehold.co/600x400/FFA500/ffffff?text=Astro+Explorer+Preview" alt="Astro Explorer Preview Image">
-            <div class="game-card-content">
-                <h3>Astro Explorer</h3>
-                <button class="play-game-button">Play Now!</button>
-            </div>
-        </div>
-    </section>
+            
+            <button class="carousel-arrow carousel-arrow-right" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
         </div>
     </section>
     

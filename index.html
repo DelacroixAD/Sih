@@ -8,6 +8,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script>
+        // Check if user is logged in
+        if (!sessionStorage.getItem("isLoggedIn")) {
+            window.location.href = "login.html";
+        }
+    </script>
 </head>
 <body>
 
@@ -27,6 +33,7 @@
           <option value="hi">हिन्दी</option>
           <option value="or">ଓଡ଼ିଆ</option>
         </select>
+        <button id="logout-btn" onclick="logout()" style="margin-left: 10px; padding: 5px 15px; border-radius: 5px; background-color: #dc2626; color: white; border: none; cursor: pointer;">Logout</button>
       </nav>
       <img src="images/avatar.png" alt="User Avatar" class="avatar">
     </div>

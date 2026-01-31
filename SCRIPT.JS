@@ -8,6 +8,9 @@
         return;
       }
 
+      // Set login flag in sessionStorage
+      sessionStorage.setItem("isLoggedIn", "true");
+      sessionStorage.setItem("userEmail", email);
       window.location.href = "index.html";
     }
 

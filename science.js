@@ -17,21 +17,34 @@ document.addEventListener('DOMContentLoaded', () => {
     // Event listener for the "START YOUR ADVENTURE" button
     startButton.addEventListener('click', startAdventure);
 
-    // Optional: You could also trigger this automatically after a delay
-    // For example, to hide the initial image after a few seconds
-    // setTimeout(startAdventure, 5000); // Fades out after 5 seconds
-});
-document.addEventListener('DOMContentLoaded', () => {
-    const startButton = document.getElementById('startAdventureButton');
-    const gamesSection = document.getElementById('featured-games');
-    const initialHero = document.getElementById('initialHeroImage');
+    // Carousel functionality
+    const track = document.querySelector('.carousel-track');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const cards = document.querySelectorAll('.game-card');
+    
+    let currentIndex = 0;
+    const cardsToShow = 2; // Show 2 cards at a time
+    const cardWidth = 300; // card width + gap
+    const maxIndex = Math.max(0, cards.length - cardsToShow);
 
-    // Smooth scroll on button click
-    startButton.addEventListener('click', () => {
-        gamesSection.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-        });
+    function updateCarousel() {
+        const offset = -currentIndex * cardWidth;
+        track.style.transform = `translateX(${offset}px)`;
+    }
+
+    prevBtn.addEventListener('click', () => {
+        if (currentIndex > 0) {
+            currentIndex--;
+            updateCarousel();
+        }
+    });
+
+    nextBtn.addEventListener('click', () => {
+        if (currentIndex < maxIndex) {
+            currentIndex++;
+            updateCarousel();
+        }
     });
 
     // Slow and subtle fade effect while scrolling
